@@ -1,0 +1,26 @@
+model:
+  type: mlp
+  units: [64, 32, 16]
+  activation: relu
+  dropout: 0.2
+
+training:
+  epochs: 100
+  batch_size: 32
+  optimizer: adam
+  learning_rate: 0.001
+  use_clr: false
+
+data:
+  test_size: 0.2
+  val_size: 0.1
+  scale: true
+  random_state: 42
+
+callbacks:
+  early_stopping:
+    monitor: val_loss
+    patience: 10
+  model_checkpoint:
+    monitor: val_loss
+    save_best_only: true

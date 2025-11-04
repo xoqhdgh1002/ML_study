@@ -1,0 +1,19 @@
+model:
+  type: cnn
+  conv_filters: [32, 64, 128]
+  dense_units: [128, 64]
+  activation: relu
+  dropout: 0.3
+
+training:
+  epochs: 50
+  batch_size: 64
+  optimizer: adam
+  learning_rate: 0.0001
+  use_clr: false
+
+data:
+  test_size: 0.2
+  val_size: 0.1
+  scale: true
+  random_state: 42

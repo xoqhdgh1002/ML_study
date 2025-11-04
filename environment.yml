@@ -1,0 +1,47 @@
+name: ml_study
+channels:
+  - defaults
+  - conda-forge
+  - anaconda
+dependencies:
+  - python=3.10
+  # Data processing
+  - numpy
+  - pandas
+  - h5py
+  - pytables
+
+  # Machine Learning & Deep Learning
+  - tensorflow=2.13
+  - scikit-learn
+  - scipy
+
+  # Visualization
+  - matplotlib
+  - seaborn
+
+  # Utilities
+  - tqdm
+  - jupyter
+  - jupyterlab
+  - ipykernel
+
+  # Code quality
+  - autopep8
+  - black
+  - flake8
+
+  - pip
+  - pip:
+    # Additional ML libraries
+    - torch
+    - torchvision
+    - keras
+
+    # Experiment tracking
+    - wandb
+    - tensorboard
+
+    # Additional utilities
+    - plotly
+    - mplhep
